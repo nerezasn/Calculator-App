@@ -1,0 +1,66 @@
+*{
+box-sizing: border-box;
+}
+body{
+font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+}
+
+div{
+    border: 1px solid black;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+button{
+    display: block;
+    border: none;
+    border-radius: 0;
+}
+.result{
+    text-align: right;
+    color: white;
+    padding: 25px 5px;
+    font-weight:  400;
+}
+.cal{
+    width: 400px;
+    background-color: black;
+    margin: 20px auto;
+}
+.cal-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cal-btn:hover {
+    background-color:#ebebeb;
+}
+.cal-btn:active {
+    background-color: #929292;
+}
+.cal-btn, .btn-delete{
+    width:24.5%;
+    padding: 20px 0;
+    font-size: 40px;
+    background-color: #d8d9db;
+}
+.cal-btn:last-child{
+    background-color: #df974c;
+    color: white;
+}
+.cal-btn:last-child:hover{
+    background-color: #dfb07e;
+}
+.cal-btn:last-child:active {
+    background-color: #c77620;
+}
+.btn-clear{
+    width: 49.65%;
+    padding: 20px 0;
+    font-size: 40px;
+}
+.zero{
+    width: 74.85%;
+}
+
